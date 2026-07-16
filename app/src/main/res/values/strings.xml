@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyClock Widget</string>
+    <string name="widget_name">SkyClock</string>
+    <string name="widget_description">Shows time, date, location, temperature, and sky conditions.</string>
+    <string name="permission_rationale">SkyClock needs your location to show local weather and sky conditions on the widget.</string>
+    <string name="grant_location">Grant location access</string>
+    <string name="location_granted">Location access granted. Updating widget…</string>
+    <string name="location_denied">Location permission denied. Tap the button again, or enable it in app settings.</string>
+    <string name="add_widget_help">Long-press your home screen → Widgets → SkyClock</string>
+    <string name="refresh_now">Refresh widget data</string>
+    <string name="refreshing_location">Getting location and weather…</string>
+    <string name="widget_updated">Updated: %1$s · %2$s</string>
+    <string name="turn_on_location">Device location is off. Enable Location in Settings, then return here.</string>
+    <string name="location_fix_unavailable">Could not get a GPS fix. On an emulator, set a location under Extended Controls → Location, then tap Refresh.</string>
+    <string name="weather_refresh_failed">Location found, but weather refresh failed. Check network and try again.</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="waiting_for_location">Waiting for location</string>
+    <string name="near_you">Near you</string>
+    <string name="current_location">Current location</string>
+    <string name="placeholder_temp">—</string>
+</resources>

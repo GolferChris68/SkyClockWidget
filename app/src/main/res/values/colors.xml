@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="widget_bg_light">#F5F5F5</color>
+    <color name="widget_bg_dark">#1A1A1A</color>
+    <color name="widget_text_primary">#1A1A1A</color>
+    <color name="widget_text_primary_light">#F5F5F5</color>
+    <color name="widget_text_secondary">#666666</color>
+    <color name="widget_text_secondary_light">#CCCCCC</color>
+    <color name="widget_icon_tint">#333333</color>
+    <color name="widget_icon_tint_light">#E0E0E0</color>
+    <color name="ic_launcher_background">#E8EEF2</color>
+</resources>

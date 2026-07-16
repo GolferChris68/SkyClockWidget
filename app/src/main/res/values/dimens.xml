@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="widget_padding">12dp</dimen>
+    <dimen name="widget_time_text">48sp</dimen>
+    <dimen name="widget_temp_text">30sp</dimen>
+    <dimen name="widget_date_text">18sp</dimen>
+    <dimen name="widget_meta_text">15sp</dimen>
+    <dimen name="widget_icon_size">40dp</dimen>
+    <dimen name="widget_corner_radius">16dp</dimen>
+</resources>
